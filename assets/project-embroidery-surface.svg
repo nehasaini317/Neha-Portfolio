@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8efe3"/>
+      <stop offset="0.48" stop-color="#e4efe8"/>
+      <stop offset="1" stop-color="#f1cfc2"/>
+    </linearGradient>
+    <pattern id="weave" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M0 8h34M0 25h34M8 0v34M25 0v34" fill="none" stroke="#5f7467" stroke-opacity=".16" stroke-width="1.4"/>
+    </pattern>
+    <pattern id="stitch" width="44" height="18" patternUnits="userSpaceOnUse">
+      <path d="M3 9h16M25 9h16" stroke="#263b61" stroke-opacity=".55" stroke-width="3" stroke-linecap="round"/>
+    </pattern>
+    <filter id="soft">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#34281f" flood-opacity=".18"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <rect width="1200" height="900" fill="url(#weave)"/>
+  <circle cx="954" cy="180" r="250" fill="#253b61" opacity=".12"/>
+  <circle cx="208" cy="708" r="310" fill="#c78364" opacity=".12"/>
+  <g filter="url(#soft)">
+    <path d="M340 186c134-66 288-42 408 44 122 88 180 234 138 356-39 115-161 184-312 184-158 0-292-72-350-188-63-128-25-317 116-396z" fill="#fffdf9" opacity=".78"/>
+  </g>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M329 475c74-92 160-147 260-159 108-13 204 24 286 112" stroke="#253b61" stroke-width="10" opacity=".82"/>
+    <path d="M326 520c98-90 205-126 321-107 86 14 159 58 221 133" stroke="#8fa89a" stroke-width="9" opacity=".9"/>
+    <path d="M365 571c83-55 172-73 266-54 70 14 134 48 191 101" stroke="#c78364" stroke-width="8" opacity=".88"/>
+  </g>
+  <g fill="#fff8ee" stroke="#253b61" stroke-width="6">
+    <path d="M589 261c-50 78-49 160 4 246 55-84 55-167-4-246z"/>
+    <path d="M508 340c-80 20-137 73-171 159 90-5 152-58 171-159z"/>
+    <path d="M675 340c82 19 140 72 174 159-91-5-154-58-174-159z"/>
+  </g>
+  <g fill="#e7c7bd" stroke="#c78364" stroke-width="5">
+    <circle cx="593" cy="510" r="42"/>
+    <circle cx="487" cy="536" r="27"/>
+    <circle cx="700" cy="536" r="27"/>
+  </g>
+  <g fill="none" stroke="#253b61" stroke-width="3" stroke-linecap="round" opacity=".72">
+    <path d="M587 316c20 58 20 107 0 148"/>
+    <path d="M442 424c-28 30-47 62-57 96"/>
+    <path d="M741 424c28 30 48 63 60 96"/>
+    <path d="M563 509c20 16 39 16 58 0"/>
+  </g>
+  <g opacity=".8">
+    <rect x="130" y="130" width="220" height="72" rx="36" fill="url(#stitch)"/>
+    <rect x="850" y="678" width="220" height="72" rx="36" fill="url(#stitch)"/>
+    <path d="M174 694c48-38 96-38 144 0s96 38 144 0 96-38 144 0" fill="none" stroke="#c78364" stroke-width="8" stroke-linecap="round"/>
+    <path d="M722 180c38 32 76 32 114 0s76-32 114 0" fill="none" stroke="#8fa89a" stroke-width="8" stroke-linecap="round"/>
+  </g>
+</svg>
